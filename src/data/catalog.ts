@@ -12,11 +12,11 @@ export const riceProducts: RiceProduct[] = [
     features: ['Uniform long grain', 'The rice cooks fluffy', 'Non-sticky cook', 'no broken grains'],
     accent: 'forest',
     packages: [
-      { size: '2kg', weightKg: 2, price: 260 },
-      { size: '5kg', weightKg: 5, price: 650 },
-      { size: '10kg', weightKg: 10, price: 1300 },
-      { size: '25kg', weightKg: 25, price: 3250 },
-      { size: '50kg', weightKg: 50, price: 6500 },
+      { size: '2kg', weightKg: 2, price: 280 },
+      { size: '5kg', weightKg: 5, price: 700 },
+      { size: '10kg', weightKg: 10, price: 1400 },
+      { size: '25kg', weightKg: 25, price: 3500 },
+      { size: '50kg', weightKg: 50, price: 7000 },
     ],
   },
   {
@@ -48,11 +48,11 @@ export const riceProducts: RiceProduct[] = [
     features: ['Naturally aromatic', 'Soft fluffy texture', 'Heirloom variety', 'Perfect for making pilau'],
     accent: 'clay',
     packages: [
-      { size: '2kg', weightKg: 2, price: 280 },
-      { size: '5kg', weightKg: 5, price: 700 },
-      { size: '10kg', weightKg: 10, price: 1400 },
-      { size: '25kg', weightKg: 25, price: 3500 },
-      { size: '50kg', weightKg: 50, price: 7000 },
+      { size: '2kg', weightKg: 2, price: 300 },
+      { size: '5kg', weightKg: 5, price: 750 },
+      { size: '10kg', weightKg: 10, price: 1500 },
+      { size: '25kg', weightKg: 25, price: 3750},
+      { size: '50kg', weightKg: 50, price: 7500 },
     ],
   },
 ];
